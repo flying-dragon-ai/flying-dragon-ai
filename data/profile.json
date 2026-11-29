@@ -42,7 +42,7 @@
         "url": "https://github.com/flying-dragon-ai/huorengan-2079-play",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2026-11-28T07:45:53Z"
+        "pushedAt": "2026-11-29T05:43:41Z"
       },
       {
         "name": "flying-dragon-ai",
@@ -50,7 +50,7 @@
         "url": "https://github.com/flying-dragon-ai/flying-dragon-ai",
         "language": "Python",
         "stars": 0,
-        "pushedAt": "2026-11-27T12:11:31Z"
+        "pushedAt": "2026-11-28T11:40:34Z"
       },
       {
         "name": "pi-provider-xhx",
@@ -241,41 +241,6 @@
   "contributions": {
     "total": 476,
     "days": [
-      {
-        "date": "2025-11-23",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-11-24",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-11-25",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-11-26",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-11-27",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-11-28",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-11-29",
-        "count": 0,
-        "level": 0
-      },
       {
         "date": "2025-11-30",
         "count": 0,
@@ -2095,12 +2060,17 @@
         "date": "2026-11-28",
         "count": 6,
         "level": 1
+      },
+      {
+        "date": "2026-11-29",
+        "count": 0,
+        "level": 0
       }
     ],
     "activeDays": 79,
     "peakCount": 69,
     "peakDay": "2026-11-13",
-    "windowDays": 371,
+    "windowDays": 365,
     "last90": 297
   }
 }
