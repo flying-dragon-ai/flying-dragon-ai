@@ -37,12 +37,20 @@
     },
     "repos": [
       {
+        "name": "interview-new",
+        "description": "",
+        "url": "https://github.com/flying-dragon-ai/interview-new",
+        "language": "JavaScript",
+        "stars": 0,
+        "pushedAt": "2026-12-01T08:45:24Z"
+      },
+      {
         "name": "flying-dragon-ai",
         "description": "GitHub profile — 5 languages, animated ASCII identity, every number fetched with gh",
         "url": "https://github.com/flying-dragon-ai/flying-dragon-ai",
         "language": "Python",
         "stars": 0,
-        "pushedAt": "2026-11-29T11:52:15Z"
+        "pushedAt": "2026-11-30T13:31:10Z"
       },
       {
         "name": "huorengan-2079-play",
@@ -59,14 +67,6 @@
         "language": "TypeScript",
         "stars": 0,
         "pushedAt": "2026-11-24T06:54:40Z"
-      },
-      {
-        "name": "interview-new",
-        "description": "",
-        "url": "https://github.com/flying-dragon-ai/interview-new",
-        "language": "JavaScript",
-        "stars": 0,
-        "pushedAt": "2026-11-23T13:06:50Z"
       },
       {
         "name": "super-agent",
@@ -239,7 +239,7 @@
     ]
   },
   "contributions": {
-    "total": 480,
+    "total": 537,
     "days": [
       {
         "date": "2025-11-30",
@@ -1914,7 +1914,7 @@
       {
         "date": "2026-10-30",
         "count": 23,
-        "level": 4
+        "level": 3
       },
       {
         "date": "2026-10-31",
@@ -2033,23 +2033,23 @@
       },
       {
         "date": "2026-11-23",
-        "count": 12,
-        "level": 2
-      },
-      {
-        "date": "2026-11-24",
-        "count": 16,
+        "count": 17,
         "level": 3
       },
       {
+        "date": "2026-11-24",
+        "count": 31,
+        "level": 4
+      },
+      {
         "date": "2026-11-25",
-        "count": 7,
-        "level": 1
+        "count": 9,
+        "level": 2
       },
       {
         "date": "2026-11-26",
-        "count": 10,
-        "level": 2
+        "count": 17,
+        "level": 3
       },
       {
         "date": "2026-11-27",
@@ -2068,14 +2068,19 @@
       },
       {
         "date": "2026-11-30",
-        "count": 4,
-        "level": 1
+        "count": 8,
+        "level": 2
+      },
+      {
+        "date": "2026-12-01",
+        "count": 24,
+        "level": 4
       }
     ],
-    "activeDays": 80,
+    "activeDays": 81,
     "peakCount": 69,
     "peakDay": "2026-11-13",
-    "windowDays": 366,
-    "last90": 301
+    "windowDays": 367,
+    "last90": 358
   }
 }
