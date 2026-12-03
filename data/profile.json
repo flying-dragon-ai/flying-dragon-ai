@@ -11,7 +11,7 @@
     "stats": {
       "ownRepos": 21,
       "forks": 55,
-      "totalStars": 7,
+      "totalStars": 8,
       "languages": [
         [
           "TypeScript",
@@ -37,6 +37,22 @@
     },
     "repos": [
       {
+        "name": "pi-provider-xhx",
+        "description": "Pi extension for 小浣熊 (SenseTime Raccoon) — OAuth login, live model catalog, OpenAI-compatible streaming",
+        "url": "https://github.com/flying-dragon-ai/pi-provider-xhx",
+        "language": "TypeScript",
+        "stars": 1,
+        "pushedAt": "2026-12-02T11:54:23Z"
+      },
+      {
+        "name": "flying-dragon-ai",
+        "description": "GitHub profile — 5 languages, animated ASCII identity, every number fetched with gh",
+        "url": "https://github.com/flying-dragon-ai/flying-dragon-ai",
+        "language": "Python",
+        "stars": 0,
+        "pushedAt": "2026-12-01T20:57:38Z"
+      },
+      {
         "name": "interview-new",
         "description": "",
         "url": "https://github.com/flying-dragon-ai/interview-new",
@@ -45,28 +61,12 @@
         "pushedAt": "2026-12-01T08:45:24Z"
       },
       {
-        "name": "flying-dragon-ai",
-        "description": "GitHub profile — 5 languages, animated ASCII identity, every number fetched with gh",
-        "url": "https://github.com/flying-dragon-ai/flying-dragon-ai",
-        "language": "Python",
-        "stars": 0,
-        "pushedAt": "2026-11-30T13:31:10Z"
-      },
-      {
         "name": "huorengan-2079-play",
         "description": "《活人感 2079 重制版》试玩版 —— 单文件版 + 观景版",
         "url": "https://github.com/flying-dragon-ai/huorengan-2079-play",
         "language": "HTML",
         "stars": 0,
         "pushedAt": "2026-11-29T05:43:41Z"
-      },
-      {
-        "name": "pi-provider-xhx",
-        "description": "Pi extension for 小浣熊 (SenseTime Raccoon) — OAuth login, live model catalog, OpenAI-compatible streaming",
-        "url": "https://github.com/flying-dragon-ai/pi-provider-xhx",
-        "language": "TypeScript",
-        "stars": 0,
-        "pushedAt": "2026-11-24T06:54:40Z"
       },
       {
         "name": "super-agent",
@@ -239,7 +239,7 @@
     ]
   },
   "contributions": {
-    "total": 537,
+    "total": 549,
     "days": [
       {
         "date": "2025-11-30",
@@ -2075,12 +2075,22 @@
         "date": "2026-12-01",
         "count": 24,
         "level": 4
+      },
+      {
+        "date": "2026-12-02",
+        "count": 12,
+        "level": 2
+      },
+      {
+        "date": "2026-12-03",
+        "count": 0,
+        "level": 0
       }
     ],
-    "activeDays": 81,
+    "activeDays": 82,
     "peakCount": 69,
     "peakDay": "2026-11-13",
-    "windowDays": 367,
-    "last90": 358
+    "windowDays": 369,
+    "last90": 370
   }
 }
