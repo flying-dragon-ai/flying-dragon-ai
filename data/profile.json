@@ -37,20 +37,20 @@
     },
     "repos": [
       {
+        "name": "flying-dragon-ai",
+        "description": "GitHub profile — 5 languages, animated ASCII identity, every number fetched with gh",
+        "url": "https://github.com/flying-dragon-ai/flying-dragon-ai",
+        "language": "Python",
+        "stars": 0,
+        "pushedAt": "2026-12-03T02:08:14Z"
+      },
+      {
         "name": "pi-provider-xhx",
         "description": "Pi extension for 小浣熊 (SenseTime Raccoon) — OAuth login, live model catalog, OpenAI-compatible streaming",
         "url": "https://github.com/flying-dragon-ai/pi-provider-xhx",
         "language": "TypeScript",
         "stars": 1,
         "pushedAt": "2026-12-02T11:54:23Z"
-      },
-      {
-        "name": "flying-dragon-ai",
-        "description": "GitHub profile — 5 languages, animated ASCII identity, every number fetched with gh",
-        "url": "https://github.com/flying-dragon-ai/flying-dragon-ai",
-        "language": "Python",
-        "stars": 0,
-        "pushedAt": "2026-12-01T20:57:38Z"
       },
       {
         "name": "interview-new",
@@ -2085,12 +2085,17 @@
         "date": "2026-12-03",
         "count": 0,
         "level": 0
+      },
+      {
+        "date": "2026-12-04",
+        "count": 0,
+        "level": 0
       }
     ],
     "activeDays": 82,
     "peakCount": 69,
     "peakDay": "2026-11-13",
-    "windowDays": 369,
+    "windowDays": 370,
     "last90": 370
   }
 }
