@@ -42,7 +42,7 @@
         "url": "https://github.com/flying-dragon-ai/flying-dragon-ai",
         "language": "Python",
         "stars": 0,
-        "pushedAt": "2026-12-03T02:08:14Z"
+        "pushedAt": "2026-12-04T04:11:48Z"
       },
       {
         "name": "pi-provider-xhx",
@@ -2090,12 +2090,17 @@
         "date": "2026-12-04",
         "count": 0,
         "level": 0
+      },
+      {
+        "date": "2026-12-05",
+        "count": 0,
+        "level": 0
       }
     ],
     "activeDays": 82,
     "peakCount": 69,
     "peakDay": "2026-11-13",
-    "windowDays": 370,
-    "last90": 370
+    "windowDays": 371,
+    "last90": 368
   }
 }
