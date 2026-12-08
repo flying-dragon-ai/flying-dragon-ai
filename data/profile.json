@@ -37,20 +37,12 @@
     },
     "repos": [
       {
-        "name": "flying-dragon-ai",
-        "description": "GitHub profile — 5 languages, animated ASCII identity, every number fetched with gh",
-        "url": "https://github.com/flying-dragon-ai/flying-dragon-ai",
-        "language": "Python",
-        "stars": 0,
-        "pushedAt": "2026-12-06T11:48:41Z"
-      },
-      {
         "name": "pi-provider-xhx",
         "description": "Pi extension for 小浣熊 (SenseTime Raccoon) — OAuth login, live model catalog, OpenAI-compatible streaming",
         "url": "https://github.com/flying-dragon-ai/pi-provider-xhx",
         "language": "TypeScript",
         "stars": 1,
-        "pushedAt": "2026-12-02T11:54:23Z"
+        "pushedAt": "2026-12-08T07:50:44Z"
       },
       {
         "name": "interview-new",
@@ -58,7 +50,15 @@
         "url": "https://github.com/flying-dragon-ai/interview-new",
         "language": "JavaScript",
         "stars": 0,
-        "pushedAt": "2026-12-01T08:45:24Z"
+        "pushedAt": "2026-12-08T05:21:45Z"
+      },
+      {
+        "name": "flying-dragon-ai",
+        "description": "GitHub profile — 5 languages, animated ASCII identity, every number fetched with gh",
+        "url": "https://github.com/flying-dragon-ai/flying-dragon-ai",
+        "language": "Python",
+        "stars": 0,
+        "pushedAt": "2026-12-07T13:15:33Z"
       },
       {
         "name": "huorengan-2079-play",
@@ -239,7 +239,7 @@
     ]
   },
   "contributions": {
-    "total": 549,
+    "total": 558,
     "days": [
       {
         "date": "2025-12-07",
@@ -2070,12 +2070,17 @@
         "date": "2026-12-07",
         "count": 0,
         "level": 0
+      },
+      {
+        "date": "2026-12-08",
+        "count": 9,
+        "level": 2
       }
     ],
-    "activeDays": 82,
+    "activeDays": 83,
     "peakCount": 69,
     "peakDay": "2026-11-13",
-    "windowDays": 366,
-    "last90": 368
+    "windowDays": 367,
+    "last90": 377
   }
 }
