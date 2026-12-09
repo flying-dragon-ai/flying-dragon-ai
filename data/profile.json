@@ -37,6 +37,30 @@
     },
     "repos": [
       {
+        "name": "pi-smart-search",
+        "description": "Pi extension wrapping the local smart-search CLI. Sourced web search, fetch, Chinese search, and library docs. 把本机 smart-search 包成 pi 工具，检索带出处。",
+        "url": "https://github.com/flying-dragon-ai/pi-smart-search",
+        "language": "TypeScript",
+        "stars": 0,
+        "pushedAt": "2026-12-09T05:13:31Z"
+      },
+      {
+        "name": "smartsearch",
+        "description": "Fork of smart-search with explicit Xiaohongshu and WeChat Official Account search. Search only.",
+        "url": "https://github.com/flying-dragon-ai/smartsearch",
+        "language": "Python",
+        "stars": 0,
+        "pushedAt": "2026-12-09T05:07:41Z"
+      },
+      {
+        "name": "flying-dragon-ai",
+        "description": "GitHub profile — 5 languages, animated ASCII identity, every number fetched with gh",
+        "url": "https://github.com/flying-dragon-ai/flying-dragon-ai",
+        "language": "Python",
+        "stars": 0,
+        "pushedAt": "2026-12-08T14:19:35Z"
+      },
+      {
         "name": "pi-provider-xhx",
         "description": "Pi extension for 小浣熊 (SenseTime Raccoon) — OAuth login, live model catalog, OpenAI-compatible streaming",
         "url": "https://github.com/flying-dragon-ai/pi-provider-xhx",
@@ -51,14 +75,6 @@
         "language": "JavaScript",
         "stars": 0,
         "pushedAt": "2026-12-08T05:21:45Z"
-      },
-      {
-        "name": "flying-dragon-ai",
-        "description": "GitHub profile — 5 languages, animated ASCII identity, every number fetched with gh",
-        "url": "https://github.com/flying-dragon-ai/flying-dragon-ai",
-        "language": "Python",
-        "stars": 0,
-        "pushedAt": "2026-12-07T13:15:33Z"
       },
       {
         "name": "huorengan-2079-play",
@@ -123,22 +139,6 @@
         "language": null,
         "stars": 0,
         "pushedAt": "2026-10-29T05:30:26Z"
-      },
-      {
-        "name": "pi-smart-search",
-        "description": "Pi extension wrapping the local smart-search CLI. Sourced web search, fetch, Chinese search, and library docs. 把本机 smart-search 包成 pi 工具，检索带出处。",
-        "url": "https://github.com/flying-dragon-ai/pi-smart-search",
-        "language": "TypeScript",
-        "stars": 0,
-        "pushedAt": "2026-10-28T08:09:19Z"
-      },
-      {
-        "name": "smartsearch",
-        "description": "Fork of smart-search with explicit Xiaohongshu and WeChat Official Account search. Search only.",
-        "url": "https://github.com/flying-dragon-ai/smartsearch",
-        "language": "Python",
-        "stars": 0,
-        "pushedAt": "2026-10-28T08:09:06Z"
       },
       {
         "name": "pi-subagent-factory",
@@ -239,7 +239,7 @@
     ]
   },
   "contributions": {
-    "total": 558,
+    "total": 562,
     "days": [
       {
         "date": "2025-12-07",
@@ -2075,12 +2075,17 @@
         "date": "2026-12-08",
         "count": 9,
         "level": 2
+      },
+      {
+        "date": "2026-12-09",
+        "count": 4,
+        "level": 1
       }
     ],
-    "activeDays": 83,
+    "activeDays": 84,
     "peakCount": 69,
     "peakDay": "2026-11-13",
-    "windowDays": 367,
-    "last90": 377
+    "windowDays": 368,
+    "last90": 381
   }
 }
