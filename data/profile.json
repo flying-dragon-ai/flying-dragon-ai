@@ -37,6 +37,14 @@
     },
     "repos": [
       {
+        "name": "flying-dragon-ai",
+        "description": "GitHub profile — 5 languages, animated ASCII identity, every number fetched with gh",
+        "url": "https://github.com/flying-dragon-ai/flying-dragon-ai",
+        "language": "Python",
+        "stars": 0,
+        "pushedAt": "2026-12-09T16:34:20Z"
+      },
+      {
         "name": "pi-smart-search",
         "description": "Pi extension wrapping the local smart-search CLI. Sourced web search, fetch, Chinese search, and library docs. 把本机 smart-search 包成 pi 工具，检索带出处。",
         "url": "https://github.com/flying-dragon-ai/pi-smart-search",
@@ -51,14 +59,6 @@
         "language": "Python",
         "stars": 0,
         "pushedAt": "2026-12-09T05:07:41Z"
-      },
-      {
-        "name": "flying-dragon-ai",
-        "description": "GitHub profile — 5 languages, animated ASCII identity, every number fetched with gh",
-        "url": "https://github.com/flying-dragon-ai/flying-dragon-ai",
-        "language": "Python",
-        "stars": 0,
-        "pushedAt": "2026-12-08T14:19:35Z"
       },
       {
         "name": "pi-provider-xhx",
@@ -2080,12 +2080,17 @@
         "date": "2026-12-09",
         "count": 4,
         "level": 1
+      },
+      {
+        "date": "2026-12-10",
+        "count": 0,
+        "level": 0
       }
     ],
     "activeDays": 84,
     "peakCount": 69,
     "peakDay": "2026-11-13",
-    "windowDays": 368,
+    "windowDays": 369,
     "last90": 381
   }
 }
