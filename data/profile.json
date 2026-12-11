@@ -37,12 +37,20 @@
     },
     "repos": [
       {
+        "name": "interview-new",
+        "description": "",
+        "url": "https://github.com/flying-dragon-ai/interview-new",
+        "language": "JavaScript",
+        "stars": 0,
+        "pushedAt": "2026-12-11T06:21:07Z"
+      },
+      {
         "name": "flying-dragon-ai",
         "description": "GitHub profile — 5 languages, animated ASCII identity, every number fetched with gh",
         "url": "https://github.com/flying-dragon-ai/flying-dragon-ai",
         "language": "Python",
         "stars": 0,
-        "pushedAt": "2026-12-09T16:34:20Z"
+        "pushedAt": "2026-12-10T18:02:48Z"
       },
       {
         "name": "pi-smart-search",
@@ -67,14 +75,6 @@
         "language": "TypeScript",
         "stars": 1,
         "pushedAt": "2026-12-08T07:50:44Z"
-      },
-      {
-        "name": "interview-new",
-        "description": "",
-        "url": "https://github.com/flying-dragon-ai/interview-new",
-        "language": "JavaScript",
-        "stars": 0,
-        "pushedAt": "2026-12-08T05:21:45Z"
       },
       {
         "name": "huorengan-2079-play",
@@ -239,7 +239,7 @@
     ]
   },
   "contributions": {
-    "total": 562,
+    "total": 569,
     "days": [
       {
         "date": "2025-12-07",
@@ -2073,7 +2073,7 @@
       },
       {
         "date": "2026-12-08",
-        "count": 9,
+        "count": 12,
         "level": 2
       },
       {
@@ -2085,12 +2085,17 @@
         "date": "2026-12-10",
         "count": 0,
         "level": 0
+      },
+      {
+        "date": "2026-12-11",
+        "count": 4,
+        "level": 1
       }
     ],
-    "activeDays": 84,
+    "activeDays": 85,
     "peakCount": 69,
     "peakDay": "2026-11-13",
-    "windowDays": 369,
-    "last90": 381
+    "windowDays": 370,
+    "last90": 388
   }
 }
