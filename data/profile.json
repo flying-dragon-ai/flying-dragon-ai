@@ -37,20 +37,20 @@
     },
     "repos": [
       {
+        "name": "flying-dragon-ai",
+        "description": "GitHub profile — 5 languages, animated ASCII identity, every number fetched with gh",
+        "url": "https://github.com/flying-dragon-ai/flying-dragon-ai",
+        "language": "Python",
+        "stars": 0,
+        "pushedAt": "2026-12-11T19:26:59Z"
+      },
+      {
         "name": "interview-new",
         "description": "",
         "url": "https://github.com/flying-dragon-ai/interview-new",
         "language": "JavaScript",
         "stars": 0,
         "pushedAt": "2026-12-11T06:21:07Z"
-      },
-      {
-        "name": "flying-dragon-ai",
-        "description": "GitHub profile — 5 languages, animated ASCII identity, every number fetched with gh",
-        "url": "https://github.com/flying-dragon-ai/flying-dragon-ai",
-        "language": "Python",
-        "stars": 0,
-        "pushedAt": "2026-12-10T18:02:48Z"
       },
       {
         "name": "pi-smart-search",
@@ -2090,12 +2090,17 @@
         "date": "2026-12-11",
         "count": 4,
         "level": 1
+      },
+      {
+        "date": "2026-12-12",
+        "count": 0,
+        "level": 0
       }
     ],
     "activeDays": 85,
     "peakCount": 69,
     "peakDay": "2026-11-13",
-    "windowDays": 370,
+    "windowDays": 371,
     "last90": 388
   }
 }
