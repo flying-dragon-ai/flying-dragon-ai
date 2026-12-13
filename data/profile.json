@@ -42,7 +42,7 @@
         "url": "https://github.com/flying-dragon-ai/flying-dragon-ai",
         "language": "Python",
         "stars": 0,
-        "pushedAt": "2026-12-11T19:26:59Z"
+        "pushedAt": "2026-12-12T18:04:22Z"
       },
       {
         "name": "interview-new",
@@ -241,41 +241,6 @@
   "contributions": {
     "total": 569,
     "days": [
-      {
-        "date": "2025-12-07",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-08",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-09",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-10",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-11",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-12",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-13",
-        "count": 0,
-        "level": 0
-      },
       {
         "date": "2025-12-14",
         "count": 0,
@@ -2095,12 +2060,17 @@
         "date": "2026-12-12",
         "count": 0,
         "level": 0
+      },
+      {
+        "date": "2026-12-13",
+        "count": 0,
+        "level": 0
       }
     ],
     "activeDays": 85,
     "peakCount": 69,
     "peakDay": "2026-11-13",
-    "windowDays": 371,
+    "windowDays": 365,
     "last90": 388
   }
 }
