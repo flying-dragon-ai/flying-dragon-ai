@@ -42,7 +42,7 @@
         "url": "https://github.com/flying-dragon-ai/flying-dragon-ai",
         "language": "Python",
         "stars": 0,
-        "pushedAt": "2026-12-13T17:32:30Z"
+        "pushedAt": "2026-12-14T19:04:25Z"
       },
       {
         "name": "interview-new",
@@ -207,6 +207,36 @@
     ],
     "upstream": [
       {
+        "repo": "llingqi77-tech/interview-new",
+        "number": 9,
+        "title": "refactor: 拆开会话引擎、LLM 路由和报告打分",
+        "url": "https://github.com/llingqi77-tech/interview-new/pull/9"
+      },
+      {
+        "repo": "llingqi77-tech/interview-new",
+        "number": 4,
+        "title": "feature/code 合入 main（Realtime / VoiceLanePool / 液态玻璃）",
+        "url": "https://github.com/llingqi77-tech/interview-new/pull/4"
+      },
+      {
+        "repo": "llingqi77-tech/interview-new",
+        "number": 3,
+        "title": "Cursor/realtime duplex voices 0778",
+        "url": "https://github.com/llingqi77-tech/interview-new/pull/3"
+      },
+      {
+        "repo": "llingqi77-tech/interview-new",
+        "number": 2,
+        "title": "feat: 增加 Apple 液态玻璃单页",
+        "url": "https://github.com/llingqi77-tech/interview-new/pull/2"
+      },
+      {
+        "repo": "llingqi77-tech/interview-new",
+        "number": 1,
+        "title": "feat(realtime): 按音色分路的 VoiceLanePool，主持改用 linjiajiejie",
+        "url": "https://github.com/llingqi77-tech/interview-new/pull/1"
+      },
+      {
         "repo": "flying-dragon-ai/interview-new",
         "number": 2,
         "title": "多角色 StepFun Realtime 全双工（无领导讨论 + 可配置单面）",
@@ -239,7 +269,7 @@
     ]
   },
   "contributions": {
-    "total": 569,
+    "total": 600,
     "days": [
       {
         "date": "2025-12-14",
@@ -2070,12 +2100,17 @@
         "date": "2026-12-14",
         "count": 0,
         "level": 0
+      },
+      {
+        "date": "2026-12-15",
+        "count": 31,
+        "level": 4
       }
     ],
-    "activeDays": 85,
+    "activeDays": 86,
     "peakCount": 69,
     "peakDay": "2026-11-13",
-    "windowDays": 366,
-    "last90": 388
+    "windowDays": 367,
+    "last90": 419
   }
 }
