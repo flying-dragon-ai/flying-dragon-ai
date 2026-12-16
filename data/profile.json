@@ -9,13 +9,13 @@
       "createdAt": "2019-12-09T02:08:04Z"
     },
     "stats": {
-      "ownRepos": 21,
+      "ownRepos": 22,
       "forks": 55,
       "totalStars": 8,
       "languages": [
         [
           "TypeScript",
-          7
+          8
         ],
         [
           "Python",
@@ -42,7 +42,15 @@
         "url": "https://github.com/flying-dragon-ai/flying-dragon-ai",
         "language": "Python",
         "stars": 0,
-        "pushedAt": "2026-12-14T19:04:25Z"
+        "pushedAt": "2026-12-15T22:58:51Z"
+      },
+      {
+        "name": "yangmao-assistant",
+        "description": "羊毛助手 · 本机优惠发现、到手价核对与价格追踪",
+        "url": "https://github.com/flying-dragon-ai/yangmao-assistant",
+        "language": "TypeScript",
+        "stars": 0,
+        "pushedAt": "2026-12-15T14:07:10Z"
       },
       {
         "name": "interview-new",
@@ -2105,12 +2113,17 @@
         "date": "2026-12-15",
         "count": 31,
         "level": 4
+      },
+      {
+        "date": "2026-12-16",
+        "count": 0,
+        "level": 0
       }
     ],
     "activeDays": 86,
     "peakCount": 69,
     "peakDay": "2026-11-13",
-    "windowDays": 367,
+    "windowDays": 368,
     "last90": 419
   }
 }
