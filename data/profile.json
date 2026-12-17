@@ -37,12 +37,20 @@
     },
     "repos": [
       {
+        "name": "pi-provider-xhx",
+        "description": "Pi extension for 小浣熊 (SenseTime Raccoon) — OAuth login, live model catalog, OpenAI-compatible streaming",
+        "url": "https://github.com/flying-dragon-ai/pi-provider-xhx",
+        "language": "TypeScript",
+        "stars": 1,
+        "pushedAt": "2026-12-17T09:15:23Z"
+      },
+      {
         "name": "flying-dragon-ai",
         "description": "GitHub profile — 5 languages, animated ASCII identity, every number fetched with gh",
         "url": "https://github.com/flying-dragon-ai/flying-dragon-ai",
         "language": "Python",
         "stars": 0,
-        "pushedAt": "2026-12-15T22:58:51Z"
+        "pushedAt": "2026-12-16T14:17:45Z"
       },
       {
         "name": "yangmao-assistant",
@@ -75,14 +83,6 @@
         "language": "Python",
         "stars": 0,
         "pushedAt": "2026-12-09T05:07:41Z"
-      },
-      {
-        "name": "pi-provider-xhx",
-        "description": "Pi extension for 小浣熊 (SenseTime Raccoon) — OAuth login, live model catalog, OpenAI-compatible streaming",
-        "url": "https://github.com/flying-dragon-ai/pi-provider-xhx",
-        "language": "TypeScript",
-        "stars": 1,
-        "pushedAt": "2026-12-08T07:50:44Z"
       },
       {
         "name": "huorengan-2079-play",
@@ -277,7 +277,7 @@
     ]
   },
   "contributions": {
-    "total": 600,
+    "total": 625,
     "days": [
       {
         "date": "2025-12-14",
@@ -2076,12 +2076,12 @@
       },
       {
         "date": "2026-12-08",
-        "count": 12,
+        "count": 14,
         "level": 2
       },
       {
         "date": "2026-12-09",
-        "count": 4,
+        "count": 5,
         "level": 1
       },
       {
@@ -2116,14 +2116,19 @@
       },
       {
         "date": "2026-12-16",
-        "count": 0,
-        "level": 0
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-12-17",
+        "count": 18,
+        "level": 3
       }
     ],
-    "activeDays": 86,
+    "activeDays": 88,
     "peakCount": 69,
     "peakDay": "2026-11-13",
-    "windowDays": 368,
-    "last90": 419
+    "windowDays": 369,
+    "last90": 437
   }
 }
